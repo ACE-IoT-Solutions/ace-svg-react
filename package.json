@@ -23,7 +23,7 @@
     "email": "andrew@aceiotsolutions.com"
   },
   "devDependencies": {
-    "@grafana/eslint-config": "^10.0.0",
+    "@grafana/eslint-config": "^10.0.2",
     "@grafana/plugin-e2e": "^4.1.1",
     "@grafana/sign-plugin": "^4.0.0",
     "@grafana/tsconfig": "^2.2.0",
@@ -81,7 +81,7 @@
     "@grafana/runtime": "13.2.4",
     "@grafana/ui": "13.2.4",
     "@grafana/schema": "13.2.4",
-    "@svgdotjs/svg.js": "3.2.8",
+    "@svgdotjs/svg.js": "3.2.12",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
