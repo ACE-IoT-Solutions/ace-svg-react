@@ -27,7 +27,7 @@ interface PanelState {
 
 SVGExtend(SVGElement, {
   openOnClick: function (this: SVGElement, url: string) {
-    this.click(() => window.open(url));
+    this.click(() => window.open(url, '_blank', 'noopener,noreferrer'));
   },
   animateContRotate: function (this: SVGElement, speed: number) {
     return (
