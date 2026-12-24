@@ -1,6 +1,6 @@
 {
   "name": "aceiot-acesvg-panel",
-  "version": "0.3.0",
+  "version": "0.2.0",
   "description": "SVG Visualization Panel",
   "scripts": {
     "clean": "rm -rf node_modules package-lock.json .eslintcache dist",
@@ -84,6 +84,9 @@
     "@svgdotjs/svg.js": "3.2.12",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
+  },
+  "overrides": {
+    "parse5": "^8.1.1"
   },
   "packageManager": "npm@12.2.3"
 }
