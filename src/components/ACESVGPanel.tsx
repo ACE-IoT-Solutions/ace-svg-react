@@ -85,7 +85,7 @@ SVGExtend(SVGDom, {
         return;
       }
     }
-    currentElement.innerHTML = newText;
+    currentElement.textContent = newText;
   },
 });
 
