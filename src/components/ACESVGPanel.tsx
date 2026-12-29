@@ -85,7 +85,7 @@ SVGExtend(SVGDom, {
         return;
       }
     }
-    currentElement.innerHTML = newText;
+    currentElement.textContent = newText;
   },
 });
 
@@ -227,8 +227,8 @@ class ACESVGPanel extends React.PureComponent<Props, PanelState> {
           this.props.theme,
           this.props.data,
           this.props.options,
-          this.state.svgNode,
-          this.state.mappedElements,
+          svgNode,
+          mappedElements,
           this.context
         );
       } catch (e) {

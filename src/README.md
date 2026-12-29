@@ -7,7 +7,7 @@
 
 ![Screenshot of plugin](https://media.giphy.com/media/YRE4DxPYqy3XCR6rL4/giphy.gif)
 
-This is an SVG panel plugin for Grafana 13.x and later.
+This is an SVG panel plugin for Grafana 13.2.0 and later.
 
 ## Why yet another SVG panel plugin?
 Yes, I definitely considered naming it YASPP...
