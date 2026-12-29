@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## 0.3.0 [2026-12-24]
 
-- Update Grafana framework to 13+
+- Update Grafana framework to 13.2+
 - Update svg.js to `3.2.12`
 - Add missing documentation for panel properties
 - Events are only listened from the panel that originated them [#95](https://github.com/ACE-IoT-Solutions/ace-svg-react/issues/95)
