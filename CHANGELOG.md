@@ -13,6 +13,8 @@ All notable changes to this project will be documented in this file.
 - Fix bug where empty SVG mappings were allowed
 - Fix several documentation issues and typos
 - Update license year to 2026
+- Specify Grafana version dependency to higher degree (13.2.x)
+- `updateXHTMLFontText()` now updates `.textContent` instead of `.innerHTML`
 
 ## 0.2.0 [2026-01-23]
 
